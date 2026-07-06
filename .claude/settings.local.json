@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(python --version)",
+      "PowerShell(pip --version)",
+      "PowerShell(Set-Location \"e:\\\\Programering\\\\APPs\\\\06.07\\\\Minesweeper Zen\\\\mobile\"; Test-Path node_modules\\\\react-native-worklets; \\(Get-Content node_modules\\\\react-native-reanimated\\\\package.json | ConvertFrom-Json\\).peerDependencies | Format-List)",
+      "PowerShell(python \"E:\\\\Temp\\\\claude\\\\e--Programering-APPs-06-07-Minesweeper-Zen\\\\8b0a37ae-4f3e-44c6-8138-5a447c017841\\\\scratchpad\\\\gen_sounds.py\")",
+      "PowerShell(node \"E:\\\\Temp\\\\claude\\\\bundled-skills\\\\2.1.201\\\\da1cb92c6912e8fa1caa16fff83b3e72\\\\dataviz\\\\scripts\\\\validate_palette.js\" \"#7A9B76,#6B8CAE,#8B7CA6\" --mode light)"
+    ]
+  }
+}
